@@ -1,0 +1,41 @@
+<svg viewBox="0 0 840 232" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbfbfa"/>
+      <stop offset="60%" stop-color="#f5f3ef"/>
+      <stop offset="100%" stop-color="#f3ece6"/>
+    </linearGradient>
+    <radialGradient id="sunsetL" cx="0.8" cy="0.22" r="0.58">
+      <stop offset="0%" stop-color="#ea8c5c" stop-opacity="0.20"/>
+      <stop offset="55%" stop-color="#a78bfa" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#fbfbfa" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ridgeL1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#94a3b8" stop-opacity="0.12"/>
+      <stop offset="52%" stop-color="#d97343" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#94a3b8" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="ridgeL2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#64748b" stop-opacity="0.08"/>
+      <stop offset="62%" stop-color="#64748b" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#64748b" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <rect width="840" height="232" rx="10" fill="url(#skyL)" stroke="#d8dee4"/>
+  <rect width="840" height="232" rx="10" fill="url(#sunsetL)"/>
+
+  <g fill="none">
+    <path d="M-10 188 C 120 156, 210 208, 340 150 C 455 98, 560 66, 650 108 C 725 142, 785 88, 855 116" stroke="url(#ridgeL1)" stroke-width="1.6"/>
+    <path d="M-10 204 C 135 174, 225 220, 355 168 C 470 120, 568 90, 656 128 C 735 160, 790 112, 855 138" stroke="url(#ridgeL2)" stroke-width="1.2"/>
+    <path d="M-10 220 C 150 192, 242 232, 372 184 C 485 142, 578 114, 662 148 C 742 178, 796 134, 855 158" stroke="url(#ridgeL2)" stroke-width="1.0"/>
+    <path d="M290 234 C 400 186, 515 138, 635 168 C 725 188, 792 156, 855 178" stroke="#64748b" stroke-opacity="0.22" stroke-width="0.9"/>
+    <circle cx="578" cy="87" r="3" fill="#d97343"/>
+    <circle cx="578" cy="87" r="9" stroke="#d97343" stroke-opacity="0.40" stroke-width="1"/>
+    <text x="594" y="90" fill="#64748b" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10">44.8378&#176; N &#183; 0.5792&#176; W</text>
+  </g>
+
+  <text x="44" y="62" fill="#64748b" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11.5" letter-spacing="0.14em">DORIAN MAIDON  /  @STATICKZZ</text>
+  <text x="44" y="116" fill="#0f172a" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="37" font-weight="700" letter-spacing="-0.035em">Applied AI Engineer.</text>
+  <text x="44" y="148" fill="#334155" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15.5" font-weight="400">Building agentic systems, reliable data pipelines &amp; software that holds up in production.</text>
+  <text x="44" y="204" fill="#c25e2f" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11.5">Bordeaux, FR</text>
+</svg>
